@@ -1,0 +1,74 @@
+/* DevLab Noindex Toggle: edit screen box and list column. */
+
+/* The box on the edit screen. */
+
+.devlab-ni-box .devlab-ni-box__row {
+	margin: 0 0 6px;
+}
+
+.devlab-ni-box .description {
+	margin: 0;
+}
+
+.devlab-ni-note {
+	margin: 10px 0 0;
+	padding: 8px 10px;
+	background: #fcf9e8;
+	border-left: 3px solid #dba617;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+/* A warning about the role of the item (front page, posts page, menu link). */
+
+.devlab-ni-warning {
+	margin: 10px 0 0;
+	padding: 8px 10px;
+	background: #fcf0f1;
+	border-left: 3px solid #d63638;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+/* The column in the lists. */
+
+.column-devlab_ni {
+	width: 110px;
+}
+
+.devlab-ni-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	padding: 1px 8px 1px 4px;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	color: #1d2327;
+	font-size: 12px;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+
+.devlab-ni-badge .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	color: #b32d2e;
+}
+
+.devlab-ni-flag {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	margin: 4px 0 0;
+	color: #b32d2e;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.devlab-ni-flag .dashicons {
+	width: 14px;
+	height: 14px;
+	font-size: 14px;
+}

@@ -1,0 +1,215 @@
+/* DevLab Noindex Toggle: admin styles. Scoped to .devlab-ni-wrap. */
+
+.devlab-ni-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 24px;
+	align-items: start;
+	max-width: 1180px;
+}
+
+@media (max-width: 1100px) {
+	.devlab-ni-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+/* Current state. */
+
+.devlab-ni-status {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 16px 0;
+	padding: 10px 14px;
+	background: #edfaef;
+	border: 1px solid #b8e6bf;
+	border-radius: 4px;
+	color: #1d2327;
+	font-size: 14px;
+}
+
+.devlab-ni-status .dashicons {
+	flex: 0 0 auto;
+	color: #00a32a;
+}
+
+/* Cards. */
+
+.devlab-ni-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin: 0 0 16px;
+}
+
+.devlab-ni-card__title {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+/* Toggle. */
+
+.devlab-ni-toggle {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	margin: 0 0 10px;
+	padding: 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.devlab-ni-toggle:hover {
+	border-color: #8c8f94;
+}
+
+.devlab-ni-toggle:has(input:checked) {
+	border-color: #2271b1;
+	background: #f6f9fc;
+}
+
+.devlab-ni-toggle input {
+	margin: 2px 0 0;
+}
+
+.devlab-ni-toggle__body {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.devlab-ni-toggle__body span {
+	color: #50575e;
+}
+
+/* Explanation lists. */
+
+.devlab-ni-list {
+	margin: 0;
+	padding-left: 20px;
+}
+
+ol.devlab-ni-list {
+	list-style: decimal;
+}
+
+.devlab-ni-list--bullets {
+	list-style: disc;
+}
+
+.devlab-ni-list li {
+	margin: 0 0 8px;
+}
+
+/* Note about other controls (SEO plugins, Reading settings). */
+
+.devlab-ni-card--note {
+	background: #fcf9e8;
+	border-color: #dba617;
+}
+
+.devlab-ni-card--note p {
+	margin: 0 0 8px;
+}
+
+.devlab-ni-card--note p:last-child {
+	margin-bottom: 0;
+}
+
+/* A hidden front page or posts page. */
+
+.devlab-ni-card--warning {
+	background: #fcf0f1;
+	border-color: #d63638;
+}
+
+.devlab-ni-card--warning p {
+	margin: 0;
+}
+
+.devlab-ni-card--warning .dashicons {
+	color: #d63638;
+	vertical-align: text-bottom;
+}
+
+/* Hidden items list. */
+
+.devlab-ni-table {
+	margin: 0 0 8px;
+}
+
+.devlab-ni-table td,
+.devlab-ni-table th {
+	vertical-align: top;
+}
+
+.devlab-ni-flag {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	margin: 0 8px 0 0;
+	color: #b32d2e;
+	white-space: nowrap;
+}
+
+.devlab-ni-flag .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+/* Portfolio box. */
+
+.devlab-ni-portfolio {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px;
+}
+
+.devlab-ni-portfolio__title {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 14px;
+}
+
+.devlab-ni-portfolio__icon {
+	flex: 0 0 40px;
+	width: 40px;
+	height: 40px;
+}
+
+.devlab-ni-portfolio__note {
+	margin: 12px 0 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+/* Featured card. */
+
+.devlab-ni-feature {
+	margin: 0 0 12px;
+	padding: 14px;
+	background: #f6f9fc;
+	border: 1px solid #2271b1;
+	border-radius: 6px;
+}
+
+.devlab-ni-feature__headline {
+	margin: 8px 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.devlab-ni-feature__text {
+	margin: 0 0 12px;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.5;
+}
